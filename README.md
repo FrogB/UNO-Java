@@ -1,7 +1,7 @@
 # UNO on Java - A Project I made back in 2024
 As time goes on, I'm going to slowly make some of my non-FNF projects public for some of the github people here to see. This'll slowly start to branch my profile here away from being one that only contains FNF repositories.
 
-Starting off, this is a project I made with a friend back in 2024 for a school assignment, a interpetation of UNO using the Java coding language.
+Starting off, this is a project I made with a friend back in 2024 for our final college assignment, a interpetation of UNO using the Java coding language.
 
 ## How to run:
 1. To start off, make sure you have the latest version of the Java Development Kit (JDK) installed. You can download it by clicking [here](https://www.oracle.com/java/technologies/downloads/).
